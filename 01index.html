@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    />
+
+    <!-- NOTE :- If you want to customize the existing Bootstrap style, then ALWAYS LINK YOUR OWN STYLESHEET AFTER THE BOOTSTRAP LINK -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+      <div class="container">
+        <h1>Bootstrap Demo</h1>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Sequi omnis rem nostrum voluptate pariatur, explicabo ducimus nobis numquam tempora sunt error nulla eaque eos temporibus optio ad quod itaque fuga.
+        Eos sunt, tempore non aut alias, deserunt quaerat eligendi vero itaque perspiciatis libero harum qui. Illo eius explicabo veniam deleniti voluptas, nostrum minima provident optio facere assumenda dolorum asperiores eligendi.
+        Natus officia tempore nostrum, asperiores explicabo itaque! Soluta ex tempora reprehenderit beatae unde temporibus culpa voluptas! Incidunt, enim aut excepturi sequi pariatur laboriosam a repellat, exercitationem eveniet illum, accusamus fugiat.
+        Ipsa perspiciatis velit maiores ea beatae at quis blanditiis optio, rerum nostrum magni dolor impedit facere, aliquid numquam quos necessitatibus quod distinctio, et culpa! Reiciendis officia quo magnam harum eveniet.
+        Necessitatibus dolore optio rerum officia eveniet, ab dignissimos beatae cumque harum culpa similique modi sit cum quae excepturi nihil in asperiores voluptatem! Minima provident ratione, repellendus quas rem id cumque?</p>
+
+        <!-- BUTTONS -->
+         <h1>Buttons</h1>
+        <button class=" btn btn-danger">btn-danger</button>
+        <button class=" btn btn-success">btn-success</button>
+        <button class=" btn btn-info">btn-info</button>
+        <button class=" btn btn-warning">btn-warning</button>
+        <button class=" btn btn-light">btn-light</button>
+
+        <button class=" btn btn-dark btn-sm">btn-dark small button</button>
+        <button class="btn btn-primary btn-lg">btn-primary large button</button>
+
+        <button class="btn btn-outline-danger">btn-outline-danger</button>
+        <button class="btn btn-outline-primary">btn-outline-primary</button>
+        <button class="btn btn-outline-warning">btn-outline-warning</button>
+
+        <button data-bs-toggle="button" class="btn">toggle button</button>
+        <button data-bs-toggle="button" class="btn btn-danger actiive">active toggle button</button>
+        <button data-bs-toggle="button" class="btn btn-outline-dark" disabled>diasable toggle button</button>
+
+        <a href="#" role="button" class="btn" data-bs-toggle="button">active toggle link</a>
+        <br><br><br><br>
+
+
+
+
+        <h1>Button Group</h1>
+        <div class="btn-group">
+          <button class="btn btn-outline-success">one</button>
+          <button class="btn btn-outline-success">two</button>
+          <button class="btn btn-outline-success">three</button>
+        </div><br><br>
+
+        <div class="btn-group">
+          <input type="checkbox" class="btn-check" id="btn1">
+          <label for="btn1" class="btn btn-outline-primary">checkbox1</label>
+
+          <input type="checkbox" class="btn-check" id="btn2">
+          <label for="btn2" class="btn btn-outline-primary">checkbox2</label>
+
+          <input type="checkbox" class="btn-check" id="btn3">
+          <label for="btn3" class="btn btn-outline-primary">checkbox3</label>
+        </div><br><br>
+
+        <div class="btn-group">
+          <input type="radio" class="btn-check" id="btnRadio1" name="btnradio" checked>
+          <label for="btnRadio1" class="btn btn-outline-warning">radio 1</label>
+
+          <input type="radio" class="btn-check" id="btnRadio2" name="btnradio">
+          <label for="btnRadio2" class="btn btn-outline-warning">radio 2</label>
+
+          <input type="radio" class="btn-check" id="btnRadio3" name="btnradio">
+          <label for="btnRadio3" class="btn btn-outline-warning">radio 3</label>
+        </div>
+        <br><br><br><br>
+
+
+
+
+        <!-- BADGES -->
+         <h1>Badges</h1>
+         <h3>Notifications<span class="badge bg-secondary">new</span></h1>
+
+         <button class="btn btn-danger">
+           Followers <span class="badge bg-dark">40+</span>
+         </button>
+
+         <button type="button" class="btn btn-primary position-relative">
+          Inbox
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+            99+
+            <span class="visually-hidden">unread messages</span>
+          </span>
+        </button>
+        <br><br><br><br>
+
+
+
+
+        <!-- Alerts -->
+         <h1>Alerts</h1>
+         <div class="alert alert-danger" role="alert">
+            Download failed !
+         </div>
+
+         <div class="alert alert-warning" role="alert">
+          warning !
+       </div>
+
+      <div class="alert alert-success alert-dismissible">
+        Congratulations!
+        <button class="btn-close" data-bs-dismiss="alert"></button>
+      </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
